@@ -477,7 +477,7 @@ stream {
     map $ssl_preread_server_name $backend {
         example.com      127.0.0.1:8443;   # nginx http
         www.example.com  127.0.0.1:8443;
-        vpn.example.com  127.0.0.1:10103;  # Xray: tcp + tls (+vision) или reality
+        dmn.example.com  127.0.0.1:10103;  # Xray: tcp + tls (+vision) или reality
         default          127.0.0.1:8443;
     }
     server {
